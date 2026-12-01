@@ -1,1411 +1,303 @@
-[2026-11-04 15:24:21]	[done]
-	build successfully !
-
-[2026-11-04 15:31:34]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 15:31:37]	[done]
-	build successfully !
-
-[2026-11-04 15:31:52]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 15:31:54]	[done]
-	build successfully !
-
-[2026-11-04 15:36:00]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 15:36:02]	[done]
-	build successfully !
-
-[2026-11-04 15:36:52]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 15:36:54]	[done]
-	build successfully !
-
-[2026-11-04 15:37:57]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 15:37:59]	[done]
-	build successfully !
-
-[2026-11-04 15:38:22]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 15:38:24]	[done]
-	build successfully !
-
-[2026-11-04 15:39:17]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 15:39:19]	[done]
-	build successfully !
-
-[2026-11-04 15:39:35]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 15:39:37]	[done]
-	build successfully !
-
-[2026-11-04 15:41:02]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 15:41:04]	[done]
-	build successfully !
-
-[2026-11-04 15:43:03]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 15:43:05]	[done]
-	build successfully !
-
-[2026-11-04 15:43:30]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 15:43:32]	[done]
-	build successfully !
-
-[2026-11-04 15:44:49]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 15:44:51]	[done]
-	build successfully !
-
-[2026-11-04 16:32:15]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 16:32:16]	compilation failed at : "c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/psfb.o -MMD ./PSFB/psfb.c
-   at unify_builder.Program.Main(String[] args_)
----
-./PSFB/psfb.c: In function 'PSFB_BSP_Init':
-./PSFB/psfb.c:332:27: error: invalid operands to binary | (have 'CM_HRPWM_TypeDef *' and 'CM_HRPWM_TypeDef *')
-  332 |     PWM_Config(HRPWM_SLAVE|HRPWM_MASTER,  PSFB_PERIOD, PSFB_PERIOD / 2);
-      |                           ^
-
-[2026-11-04 16:32:45]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 16:32:47]	[done]
-	build successfully !
-
-[2026-11-04 16:38:57]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 16:38:57]	compilation failed at : "c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/psfb.o -MMD ./PSFB/psfb.c
-   at unify_builder.Program.Main(String[] args_)
----
-./PSFB/psfb.c: In function 'DeadTime_Config':
-./PSFB/psfb.c:377:44: error: 'HRPWM_DEADTIME_VALUE' undeclared (first use in this function); did you mean 'HRPWM_DEADTIME_EQUAL_ON'?
-  377 |     HRPWM_SetDeadTimeUpValue(HRPWM_MASTER, HRPWM_DEADTIME_VALUE);
-      |                                            ^~~~~~~~~~~~~~~~~~~~
-      |                                            HRPWM_DEADTIME_EQUAL_ON
-./PSFB/psfb.c:377:44: note: each undeclared identifier is reported only once for each function it appears in
-
-[2026-11-04 16:39:44]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 16:39:46]	[done]
-	build successfully !
-
-[2026-11-04 16:41:43]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 16:41:45]	[done]
-	build successfully !
-
-[2026-11-04 16:42:50]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 16:42:52]	[done]
-	build successfully !
-
-[2026-11-04 16:44:35]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 16:44:37]	[done]
-	build successfully !
-
-[2026-11-04 16:45:00]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 16:45:02]	[done]
-	build successfully !
-
-[2026-11-04 16:45:29]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 16:45:31]	[done]
-	build successfully !
-
-[2026-11-04 16:47:29]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 16:47:30]	compilation failed at : "c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/psfb.o -MMD ./PSFB/psfb.c
-   at unify_builder.Program.Main(String[] args_)
----
-./PSFB/psfb.c: In function 'DeadTime_Config':
-./PSFB/psfb.c:376:44: error: 'HRPWM_DEADTIME_VALUE' undeclared (first use in this function); did you mean 'HRPWM_DEADTIME_EQUAL_ON'?
-  376 |     HRPWM_SetDeadTimeUpValue(HRPWM_MASTER, HRPWM_DEADTIME_VALUE);
-      |                                            ^~~~~~~~~~~~~~~~~~~~
-      |                                            HRPWM_DEADTIME_EQUAL_ON
-./PSFB/psfb.c:376:44: note: each undeclared identifier is reported only once for each function it appears in
-
-[2026-11-04 16:47:49]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 16:47:51]	[done]
-	build successfully !
-
-[2026-11-04 16:50:42]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 16:50:44]	[done]
-	build successfully !
-
-[2026-11-04 17:04:44]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 17:04:46]	[done]
-	build successfully !
-
-[2026-11-04 17:05:10]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 17:05:12]	[done]
-	build successfully !
-
-[2026-11-04 17:06:05]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 17:06:06]	[done]
-	build successfully !
-
-[2026-11-04 17:07:21]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 17:07:23]	[done]
-	build successfully !
-
-[2026-11-04 17:08:14]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 17:08:16]	[done]
-	build successfully !
-
-[2026-11-04 17:09:54]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 17:09:57]	[done]
-	build successfully !
-
-[2026-11-04 17:10:18]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 17:10:20]	[done]
-	build successfully !
-
-[2026-11-04 17:26:37]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 17:26:37]	compilation failed at : "c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/psfb.o -MMD ./PSFB/psfb.c
-   at unify_builder.Program.Main(String[] args_)
----
-./PSFB/psfb.c:397:6: error: conflicting types for 'PWM_Config'; have 'void(uint32_t,  uint32_t)' {aka 'void(long unsigned int,  long unsigned int)'}
-  397 | void PWM_Config(uint32_t u32PeriodValue, uint32_t u32CompareValue)
-      |      ^~~~~~~~~~
-In file included from ./PSFB/psfb.c:24:
-./PSFB/psfb.h:119:21: note: previous declaration of 'PWM_Config' with type 'void(CM_HRPWM_TypeDef *, uint32_t,  uint32_t)' {aka 'void(CM_HRPWM_TypeDef *, long unsigned int,  long unsigned int)'}
-  119 | void                PWM_Config(CM_HRPWM_TypeDef *HRPWMx, uint32_t u32PeriodValue, uint32_t u32CompareValue);
-      |                     ^~~~~~~~~~
-
-[2026-11-04 17:27:01]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 17:27:02]	compilation failed at : "c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/psfb.o -MMD ./PSFB/psfb.c
-   at unify_builder.Program.Main(String[] args_)
----
-In file included from ./PSFB/psfb.c:24:
-./PSFB/psfb.c: In function 'PSFB_BSP_Init':
-./PSFB/psfb.h:51:33: error: passing argument 1 of 'PWM_Config' makes integer from pointer without a cast [-Wint-conversion]
-   51 | #define HRPWM_MASTER            (CM_HRPWM2)
-      |                                 ^~~~~~~~~~~
-      |                                 |
-      |                                 CM_HRPWM_TypeDef *
-./PSFB/psfb.c:333:16: note: in expansion of macro 'HRPWM_MASTER'
-  333 |     PWM_Config(HRPWM_MASTER,  PSFB_PERIOD, PSFB_PERIOD / 3);
-      |                ^~~~~~~~~~~~
-./PSFB/psfb.h:119:41: note: expected 'uint32_t' {aka 'long unsigned int'} but argument is of type 'CM_HRPWM_TypeDef *'
-  119 | void                PWM_Config(uint32_t u32PeriodValue, uint32_t u32CompareValue);
-      |                                ~~~~~~~~~^~~~~~~~~~~~~~
-./PSFB/psfb.c:333:5: error: too many arguments to function 'PWM_Config'; expected 2, have 3
-  333 |     PWM_Config(HRPWM_MASTER,  PSFB_PERIOD, PSFB_PERIOD / 3);
-      |     ^~~~~~~~~~
-./PSFB/psfb.h:119:21: note: declared here
-  119 | void                PWM_Config(uint32_t u32PeriodValue, uint32_t u32CompareValue);
-      |                     ^~~~~~~~~~
-
-[2026-11-04 17:27:26]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 17:27:28]	[done]
-	build successfully !
-
-[2026-11-04 17:31:33]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-04 17:31:34]	[done]
-	build successfully !
-
-[2026-11-20 15:32:24]	[info] incremental build: 21 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\GCC\startup_hc32f334.S': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\common\syscalls.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\common\system_hc32f334.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_adc.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_aos.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_clk.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_dma.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_efm.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_fcg.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_gpio.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_hrpwm.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_icg.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_interrupts.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_pwc.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_sram.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_tmra.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_usart.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\driver\src\hc32_ll_utility.c': compiler options has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 15:32:31]	[done]
-	build successfully !
-
-[2026-11-20 15:37:13]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 15:37:15]	[done]
-	build successfully !
-
-[2026-11-20 16:14:31]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 16:14:33]	[done]
-	build successfully !
-
-[2026-11-20 16:15:01]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 16:15:02]	compilation failed at : "c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/psfb.o -MMD ./PSFB/psfb.c
-   at unify_builder.Program.Main(String[] args_)
----
-./PSFB/psfb.c: In function 'PWM_Config':
-./PSFB/psfb.c:456:32: error: 'HRPWMx' undeclared (first use in this function)
-  456 |     (void)HRPWM_DeadTimeConfig(HRPWMx, &stcDeadtimeInit);
-      |                                ^~~~~~
-./PSFB/psfb.c:456:32: note: each undeclared identifier is reported only once for each function it appears in
-
-[2026-11-20 16:15:26]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 16:15:28]	compilation failed at : "c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/psfb.o -MMD ./PSFB/psfb.c
-   at unify_builder.Program.Main(String[] args_)
----
-./PSFB/psfb.c: In function 'PWM_Config':
-./PSFB/psfb.c:467:31: error: 'HRPWMx' undeclared (first use in this function)
-  467 |         (void)HRPWM_PH_Config(HRPWMx, &stcPhInit);
-      |                               ^~~~~~
-./PSFB/psfb.c:467:31: note: each undeclared identifier is reported only once for each function it appears in
-
-[2026-11-20 16:15:36]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 16:15:38]	[done]
-	build successfully !
-
-[2026-11-20 16:16:18]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 16:16:18]	compilation failed at : "c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/psfb.o -MMD ./PSFB/psfb.c
-   at unify_builder.Program.Main(String[] args_)
----
-In file included from ./PSFB/psfb.c:24:
-./PSFB/psfb.c: In function 'PWM_Config':
-./PSFB/psfb.h:51:33: error: passing argument 1 of 'HRPWM_SYNC_Config' from incompatible pointer type [-Wincompatible-pointer-types]
-   51 | #define HRPWM_MASTER            (CM_HRPWM2)
-      |                                 ^~~~~~~~~~~
-      |                                 |
-      |                                 CM_HRPWM_TypeDef *
-./PSFB/psfb.c:447:29: note: in expansion of macro 'HRPWM_MASTER'
-  447 |     (void)HRPWM_SYNC_Config(HRPWM_MASTER, &stcSyncConfig);                      // 同步脉冲配置
-      |                             ^~~~~~~~~~~~
-In file included from driver/inc/hc32_ll.h:210,
-                 from ./PSFB/psfb.h:22:
-driver/inc/hc32_ll_hrpwm.h:7174:59: note: expected 'stc_hrpwm_sync_output_config_t *' but argument is of type 'CM_HRPWM_TypeDef *'
- 7174 | int32_t HRPWM_SYNC_Config(stc_hrpwm_sync_output_config_t *pstcSyncConfig);
-      |                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
-./PSFB/psfb.c:447:11: error: too many arguments to function 'HRPWM_SYNC_Config'; expected 1, have 2
-  447 |     (void)HRPWM_SYNC_Config(HRPWM_MASTER, &stcSyncConfig);                      // 同步脉冲配置
-      |           ^~~~~~~~~~~~~~~~~               ~~~~~~~~~~~~~~
-driver/inc/hc32_ll_hrpwm.h:7174:9: note: declared here
- 7174 | int32_t HRPWM_SYNC_Config(stc_hrpwm_sync_output_config_t *pstcSyncConfig);
-      |         ^~~~~~~~~~~~~~~~~
-
-[2026-11-20 16:17:25]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 16:17:28]	[done]
-	build successfully !
-
-[2026-11-20 16:18:34]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 16:18:36]	[done]
-	build successfully !
-
-[2026-11-20 16:21:11]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 16:21:13]	[done]
-	build successfully !
-
-[2026-11-20 16:21:52]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 16:21:54]	[done]
-	build successfully !
-
-[2026-11-20 16:23:46]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 16:23:48]	[done]
-	build successfully !
-
-[2026-11-20 16:24:52]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 16:24:55]	[done]
-	build successfully !
-
-[2026-11-20 17:20:44]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 17:20:46]	[done]
-	build successfully !
-
-[2026-11-20 17:21:43]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-20 17:21:46]	[done]
-	build successfully !
-
-[2026-11-23 13:49:07]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 13:49:09]	[done]
-	build successfully !
-
-[2026-11-23 13:51:21]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 13:51:23]	[done]
-	build successfully !
-
-[2026-11-23 13:51:51]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 13:51:53]	[done]
-	build successfully !
-
-[2026-11-23 13:52:18]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 13:52:20]	[done]
-	build successfully !
-
-[2026-11-23 14:23:13]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 14:23:14]	[done]
-	build successfully !
-
-[2026-11-23 14:25:58]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 14:26:00]	[done]
-	build successfully !
-
-[2026-11-23 14:27:52]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 14:27:54]	[done]
-	build successfully !
-
-[2026-11-23 14:28:47]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 14:28:49]	[done]
-	build successfully !
-
-[2026-11-23 14:40:22]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 14:40:24]	[done]
-	build successfully !
-
-[2026-11-23 14:51:27]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 14:51:29]	[done]
-	build successfully !
-
-[2026-11-23 14:55:45]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': dependence 'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.h' has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 14:55:48]	[done]
-	build successfully !
-
-[2026-11-23 16:15:15]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:15:17]	[done]
-	build successfully !
-
-[2026-11-23 16:24:46]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:24:48]	[done]
-	build successfully !
-
-[2026-11-23 16:25:09]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:25:11]	[done]
-	build successfully !
-
-[2026-11-23 16:25:23]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:25:26]	[done]
-	build successfully !
-
-[2026-11-23 16:25:39]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:25:41]	[done]
-	build successfully !
-
-[2026-11-23 16:29:25]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:29:27]	[done]
-	build successfully !
-
-[2026-11-23 16:31:01]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:31:02]	link failed !, exit code: 1
-   at unify_builder.Program.Main(String[] args_)
----
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: ./build/Debug/XHCODE.elf has a LOAD segment with RWX permissions
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/source/main.o: in function `main':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./source/main.c:70:(.text.main+0x6e): undefined reference to `PSFB_Start'
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: (PSFB_Start): Unknown destination type (ARM/Thumb) in ./build/Debug/.obj/source/main.o
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./source/main.c:70:(.text.main+0x6e): dangerous relocation: unsupported relocation
-Memory region         Used Size  Region Size  %age Used
-           FLASH:       29132 B       128 KB     22.23%
-        OTP_DATA:          64 B         1 KB      6.25%
-        OTP_LOCK:          68 B         68 B    100.00%
-             RAM:         532 B        32 KB      1.62%
-            RAMB:           0 B         4 KB      0.00%
-collect2.exe: error: ld returned 1 exit status
-
-
-[2026-11-23 16:31:44]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': dependence 'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.h' has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:31:46]	[done]
-	build successfully !
-
-[2026-11-23 16:36:08]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:36:10]	[done]
-	build successfully !
-
-[2026-11-23 16:38:17]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:38:20]	[done]
-	build successfully !
-
-[2026-11-23 16:39:32]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:39:34]	[done]
-	build successfully !
-
-[2026-11-23 16:42:55]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:42:57]	[done]
-	build successfully !
-
-[2026-11-23 16:45:24]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:45:25]	[done]
-	build successfully !
-
-[2026-11-23 16:45:56]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:45:58]	[done]
-	build successfully !
-
-[2026-11-23 16:47:01]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:47:02]	[done]
-	build successfully !
-
-[2026-11-23 16:47:39]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:47:40]	[done]
-	build successfully !
-
-[2026-11-23 16:48:27]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:48:28]	[done]
-	build successfully !
-
-[2026-11-23 16:50:22]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:50:24]	[done]
-	build successfully !
-
-[2026-11-23 16:50:36]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:50:38]	[done]
-	build successfully !
-
-[2026-11-23 16:53:12]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-23 16:53:14]	[done]
-	build successfully !
-
-[2026-11-23 17:06:01]	[info] incremental build: 2 source files changed
+[2026-12-01 09:54:26]	[info] incremental build: 23 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\GCC\startup_hc32f334.S': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\psfb.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\pwm.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\common\syscalls.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\common\system_hc32f334.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_adc.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_aos.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_clk.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_dma.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_efm.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_fcg.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_gpio.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_hrpwm.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_icg.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_interrupts.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_pwc.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_sram.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_tmra.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_usart.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\driver\src\hc32_ll_utility.c': object (.o) file not exist
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': object (.o) file not exist
 
-[2026-11-23 17:06:03]	[done]
+[2026-12-01 09:54:35]	[done]
 	build successfully !
 
-[2026-11-23 17:08:36]	[info] incremental build: 1 source files changed
+[2026-12-01 10:05:17]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-23 17:08:38]	[done]
+[2026-12-01 10:05:19]	[done]
 	build successfully !
 
-[2026-11-23 17:14:00]	[info] incremental build: 2 source files changed
+[2026-12-01 10:15:35]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-23 17:14:03]	[done]
+[2026-12-01 10:15:37]	[done]
 	build successfully !
 
-[2026-11-23 17:19:56]	[info] incremental build: 1 source files changed
+[2026-12-01 11:47:25]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-23 17:19:58]	[done]
+[2026-12-01 11:47:27]	[done]
 	build successfully !
 
-[2026-11-23 17:29:27]	[info] incremental build: 2 source files changed
+[2026-12-01 14:00:40]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-23 17:29:29]	[done]
+[2026-12-01 14:00:42]	[done]
 	build successfully !
 
-[2026-11-24 13:52:45]	[info] incremental build: 2 source files changed
+[2026-12-01 14:32:17]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-24 13:52:47]	[done]
+[2026-12-01 14:32:20]	[done]
 	build successfully !
 
-[2026-11-24 14:53:28]	[info] incremental build: 1 source files changed
+[2026-12-01 14:34:05]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-24 14:53:29]	compilation failed at : "c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c", exit code: 1
+[2026-12-01 14:34:06]	compilation failed at : "c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c", exit code: 1
 command: 
   "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/source/main.o -MMD ./source/main.c
    at unify_builder.Program.Main(String[] args_)
 ---
 ./source/main.c: In function 'main':
-./source/main.c:65:37: error: expected expression before '%' token
-   65 |         if (m_stcTime.cnt1 % 10000U)%2U == 0U)
-      |                                     ^
-./source/main.c:65:9: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
-   65 |         if (m_stcTime.cnt1 % 10000U)%2U == 0U)
-      |         ^~
-./source/main.c:65:46: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
-   65 |         if (m_stcTime.cnt1 % 10000U)%2U == 0U)
-      |                                              ^
-./source/main.c:65:46: error: expected statement before ')' token
-./source/main.c:71:9: error: 'else' without a previous 'if'
-   71 |         else
-      |         ^~~~
+./source/main.c:110:69: error: 'isenseLatestA' undeclared (first use in this function)
+  110 |             snprintf(UartStr, sizeof(UartStr), "Current: %.3f A\n", isenseLatestA);
+      |                                                                     ^~~~~~~~~~~~~
+./source/main.c:110:69: note: each undeclared identifier is reported only once for each function it appears in
 
-[2026-11-24 14:53:42]	[info] incremental build: 1 source files changed
+[2026-12-01 14:34:33]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-24 14:53:43]	[done]
+[2026-12-01 14:34:35]	[done]
 	build successfully !
 
-[2026-11-24 14:58:52]	[info] incremental build: 1 source files changed
+[2026-12-01 14:35:39]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-24 14:58:53]	[done]
+[2026-12-01 14:35:41]	[done]
 	build successfully !
 
-[2026-11-24 14:59:38]	[info] incremental build: 1 source files changed
+[2026-12-01 14:40:22]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-24 14:59:39]	[done]
+[2026-12-01 14:40:24]	[done]
 	build successfully !
 
-[2026-11-24 14:59:50]	[info] incremental build: 1 source files changed
+[2026-12-01 14:40:44]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-24 14:59:52]	[done]
+[2026-12-01 14:40:46]	[done]
 	build successfully !
 
-[2026-11-24 15:20:52]	[info] incremental build: 1 source files changed
+[2026-12-01 16:07:24]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-24 15:20:53]	[done]
+[2026-12-01 16:07:26]	[done]
 	build successfully !
 
-[2026-11-25 09:51:43]	[info] incremental build: 2 source files changed
+[2026-12-01 16:11:51]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\adc.c': object (.o) file not exist
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 09:51:44]	link failed !, exit code: 1
-   at unify_builder.Program.Main(String[] args_)
----
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:35: multiple definition of `isenseDmaBuf'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:35: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o: in function `PSFB_SetPhase':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:76: multiple definition of `PSFB_SetPhase'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:76: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o: in function `PSFB_GetPhase':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:95: multiple definition of `PSFB_GetPhase'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:95: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o: in function `PSFB_Soft_Start':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:107: multiple definition of `PSFB_Soft_Start'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:107: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o: in function `PSFB_Stop':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:153: multiple definition of `PSFB_Stop'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:153: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o: in function `PSFB_Start':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:173: multiple definition of `PSFB_Start'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:173: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o: in function `Phase_Config':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:190: multiple definition of `Phase_Config'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:190: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o: in function `PWM_Config':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:225: multiple definition of `PWM_Config'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:225: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o: in function `ISENSE_Sample':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:398: multiple definition of `ISENSE_Sample'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:398: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o: in function `ISENSE_GetCurrent':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:426: multiple definition of `ISENSE_GetCurrent'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:426: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o: in function `ISENSE_CheckOverCurrent':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:436: multiple definition of `ISENSE_CheckOverCurrent'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:436: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o: in function `ISENSE_Init':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:451: multiple definition of `ISENSE_Init'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:451: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: ./build/Debug/.obj/PSFB/psfb.o: in function `PSFB_BSP_Init':
-c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/psfb.c:460: multiple definition of `PSFB_BSP_Init'; ./build/Debug/.obj/PSFB/adc.o:c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse/./PSFB/adc.c:460: first defined here
-C:/Users/rsta1033/.eide/tools/gcc_arm/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/bin/ld.exe: warning: ./build/Debug/XHCODE.elf has a LOAD segment with RWX permissions
-Memory region         Used Size  Region Size  %age Used
-           FLASH:       29604 B       128 KB     22.59%
-        OTP_DATA:          64 B         1 KB      6.25%
-        OTP_LOCK:          68 B         68 B    100.00%
-             RAM:         548 B        32 KB      1.67%
-            RAMB:           0 B         4 KB      0.00%
-collect2.exe: error: ld returned 1 exit status
-
-
-[2026-11-25 09:57:58]	[info] incremental build: 3 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\adc.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 09:57:59]	compilation failed at : "c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\adc.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/adc.o -MMD ./PSFB/adc.c
-   at unify_builder.Program.Main(String[] args_)
----
-./PSFB/adc.c:30:31: error: 'ISENSE_FILTER_WINDOW' undeclared here (not in a function)
-   30 | static uint16_t     isenseBuf[ISENSE_FILTER_WINDOW] = {0};      // 采样数据滤波缓冲�?      |                               ^~~~~~~~~~~~~~~~~~~~
-./PSFB/adc.c:34:34: error: 'ISENSE_DMA_BUF_DEPTH' undeclared here (not in a function)
-   34 | volatile uint16_t   isenseDmaBuf[ISENSE_DMA_BUF_DEPTH] = {0};   // DMA搬运缓冲�?      |                                  ^~~~~~~~~~~~~~~~~~~~
-./PSFB/adc.c: In function 'ISENSE_GPIO_Init':
-./PSFB/adc.c:50:15: error: 'ISENSE_ADC_PORT' undeclared (first use in this function)
-   50 |     GPIO_Init(ISENSE_ADC_PORT, ISENSE_ADC_PIN, &stcGpio);
-      |               ^~~~~~~~~~~~~~~
-./PSFB/adc.c:50:15: note: each undeclared identifier is reported only once for each function it appears in
-./PSFB/adc.c:50:32: error: 'ISENSE_ADC_PIN' undeclared (first use in this function)
-   50 |     GPIO_Init(ISENSE_ADC_PORT, ISENSE_ADC_PIN, &stcGpio);
-      |                                ^~~~~~~~~~~~~~
-./PSFB/adc.c: In function 'ISENSE_ADC_Init':
-./PSFB/adc.c:69:14: error: 'ISENSE_ADC_UNIT' undeclared (first use in this function); did you mean 'ISENSE_ADC_Init'?
-   69 |     ADC_Init(ISENSE_ADC_UNIT, &stcAdcInit);
-      |              ^~~~~~~~~~~~~~~
-      |              ISENSE_ADC_Init
-./PSFB/adc.c:71:43: error: 'ISENSE_ADC_CH' undeclared (first use in this function); did you mean 'ISENSE_ADC_Init'?
-   71 |     ADC_ChCmd(ISENSE_ADC_UNIT, ADC_SEQ_A, ISENSE_ADC_CH, ENABLE);
-      |                                           ^~~~~~~~~~~~~
-      |                                           ISENSE_ADC_Init
-./PSFB/adc.c: In function 'ISENSE_DMA_Init':
-./PSFB/adc.c:96:46: error: 'ISENSE_ADC_UNIT' undeclared (first use in this function); did you mean 'ISENSE_ADC_Init'?
-   96 |     stcDmaInit.u32SrcAddr       = (uint32_t)&ISENSE_ADC_UNIT->DR0;
-      |                                              ^~~~~~~~~~~~~~~
-      |                                              ISENSE_ADC_Init
-./PSFB/adc.c:103:14: error: 'ISENSE_DMA_UNIT' undeclared (first use in this function); did you mean 'ISENSE_DMA_Init'?
-  103 |     DMA_Init(ISENSE_DMA_UNIT, ISENSE_DMA_CH, &stcDmaInit);
-      |              ^~~~~~~~~~~~~~~
-      |              ISENSE_DMA_Init
-./PSFB/adc.c:103:31: error: 'ISENSE_DMA_CH' undeclared (first use in this function); did you mean 'ISENSE_DMA_Init'?
-  103 |     DMA_Init(ISENSE_DMA_UNIT, ISENSE_DMA_CH, &stcDmaInit);
-      |                               ^~~~~~~~~~~~~
-      |                               ISENSE_DMA_Init
-./PSFB/adc.c: In function 'ISENSE_ReadRaw':
-./PSFB/adc.c:123:35: error: 'ISENSE_DMA_UNIT' undeclared (first use in this function); did you mean 'ISENSE_DMA_Init'?
-  123 |     u32Remain = DMA_GetTransCount(ISENSE_DMA_UNIT, ISENSE_DMA_CH);
-      |                                   ^~~~~~~~~~~~~~~
-      |                                   ISENSE_DMA_Init
-./PSFB/adc.c:123:52: error: 'ISENSE_DMA_CH' undeclared (first use in this function); did you mean 'ISENSE_DMA_Init'?
-  123 |     u32Remain = DMA_GetTransCount(ISENSE_DMA_UNIT, ISENSE_DMA_CH);
-      |                                                    ^~~~~~~~~~~~~
-      |                                                    ISENSE_DMA_Init
-./PSFB/adc.c: In function 'ISENSE_Sample':
-./PSFB/adc.c:160:21: error: implicit declaration of function 'ISENSE_ADC_TO_CURRENT' [-Wimplicit-function-declaration]
-  160 |     isenseLatestA = ISENSE_ADC_TO_CURRENT(u16Raw);
-      |                     ^~~~~~~~~~~~~~~~~~~~~
-./PSFB/adc.c: In function 'ISENSE_CheckOverCurrent':
-./PSFB/adc.c:181:26: error: 'ISENSE_OVERCURRENT_A' undeclared (first use in this function)
-  181 |     if (isenseLatestA >= ISENSE_OVERCURRENT_A)
-      |                          ^~~~~~~~~~~~~~~~~~~~
-./PSFB/adc.c: At top level:
-./PSFB/adc.c:30:21: warning: 'isenseBuf' defined but not used [-Wunused-variable]
-   30 | static uint16_t     isenseBuf[ISENSE_FILTER_WINDOW] = {0};      // 采样数据滤波缓冲�?      |                     ^~~~~~~~~
-
-[2026-11-25 09:58:16]	[info] incremental build: 3 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\adc.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 09:58:17]	compilation failed at : "c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\adc.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/adc.o -MMD ./PSFB/adc.c
-   at unify_builder.Program.Main(String[] args_)
----
-./PSFB/adc.c: In function 'ISENSE_CheckOverCurrent':
-./PSFB/adc.c:183:9: error: implicit declaration of function 'PSFB_Stop' [-Wimplicit-function-declaration]
-  183 |         PSFB_Stop();
-      |         ^~~~~~~~~
-
-[2026-11-25 09:58:54]	[info] incremental build: 3 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\adc.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 09:58:54]	compilation failed at : "c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\adc.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/adc.o -MMD ./PSFB/adc.c
-   at unify_builder.Program.Main(String[] args_)
----
-./PSFB/adc.c:175:7: error: expected ';' before 'void'
-  175 | EXTERN void PSFB_Stop(void);
-      |       ^~~~~
-      |       ;
-
-[2026-11-25 09:59:07]	[info] incremental build: 3 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\adc.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\psfb.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 09:59:10]	[done]
+[2026-12-01 16:11:53]	[done]
 	build successfully !
 
-[2026-11-25 10:00:22]	[info] incremental build: 2 source files changed
+[2026-12-01 16:12:27]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\adc.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 10:00:25]	[done]
+[2026-12-01 16:12:29]	[done]
 	build successfully !
 
-[2026-11-25 14:07:15]	[info] incremental build: 3 source files changed
+[2026-12-01 16:14:43]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\adc.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\i2c.c': object (.o) file not exist
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 14:07:16]	compilation failed at : "c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\i2c.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/i2c.o -MMD ./PSFB/i2c.c
-   at unify_builder.Program.Main(String[] args_)
----
-./PSFB/i2c.c: In function 'I2C_Init':
-./PSFB/i2c.c:28:5: error: implicit declaration of function 'I2C_StructInit'; did you mean 'ADC_StructInit'? [-Wimplicit-function-declaration]
-   28 |     I2C_StructInit(&stcI2cInit);
-      |     ^~~~~~~~~~~~~~
-      |     ADC_StructInit
-./PSFB/i2c.c:28:21: error: 'stcI2cInit' undeclared (first use in this function)
-   28 |     I2C_StructInit(&stcI2cInit);
-      |                     ^~~~~~~~~~
-./PSFB/i2c.c:28:21: note: each undeclared identifier is reported only once for each function it appears in
-./PSFB/i2c.c: At top level:
-./PSFB/i2c.c:32:1: warning: '/*' within comment [-Wcomment]
-   32 | /***********************************************************************/
-./PSFB/i2c.c: In function 'I2C_BSP_Init':
-./PSFB/i2c.c:42:5: error: implicit declaration of function 'I2C_DMA_Init'; did you mean 'I2C_BSP_Init'? [-Wimplicit-function-declaration]
-   42 |     I2C_DMA_Init();
-      |     ^~~~~~~~~~~~
-      |     I2C_BSP_Init
-
-[2026-11-25 14:07:43]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\i2c.c': object (.o) file not exist
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 14:07:46]	[done]
+[2026-12-01 16:14:45]	[done]
 	build successfully !
 
-[2026-11-25 14:08:09]	[info] incremental build: 2 source files changed
+[2026-12-01 16:18:17]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\i2c.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 14:08:12]	[done]
+[2026-12-01 16:18:19]	[done]
 	build successfully !
 
-[2026-11-25 15:18:40]	[info] incremental build: 1 source files changed
+[2026-12-01 16:23:49]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 15:18:42]	[done]
+[2026-12-01 16:23:50]	[done]
 	build successfully !
 
-[2026-11-25 15:30:00]	[info] incremental build: 1 source files changed
+[2026-12-01 16:25:02]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 15:30:01]	compilation failed at : "c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/source/main.o -MMD ./source/main.c
-   at unify_builder.Program.Main(String[] args_)
----
-./source/main.c: In function 'main':
-./source/main.c:91:29: error: implicit declaration of function 'ISENSE_Sample' [-Wimplicit-function-declaration]
-   91 |             float current = ISENSE_Sample();
-      |                             ^~~~~~~~~~~~~
-
-[2026-11-25 15:30:28]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 15:30:30]	[done]
+[2026-12-01 16:25:05]	[done]
 	build successfully !
 
-[2026-11-25 15:32:45]	[info] incremental build: 1 source files changed
+[2026-12-01 16:25:23]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 15:32:47]	[done]
+[2026-12-01 16:25:25]	[done]
 	build successfully !
 
-[2026-11-25 16:24:18]	[info] incremental build: 2 source files changed
+[2026-12-01 16:40:03]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': object (.o) file not exist
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 16:24:18]	compilation failed at : "c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/PSFB/pwm.o -MMD ./PSFB/pwm.c
-   at unify_builder.Program.Main(String[] args_)
----
-./PSFB/pwm.c: In function 'PWM_TIM_Init':
-./PSFB/pwm.c:67:5: error: implicit declaration of function 'TMRA_ClearCount' [-Wimplicit-function-declaration]
-   67 |     TMRA_ClearCount(CM_TMRA_4);
-      |     ^~~~~~~~~~~~~~~
-./PSFB/pwm.c:68:5: error: implicit declaration of function 'TMRA_PWM_Start'; did you mean 'TMRA_Start'? [-Wimplicit-function-declaration]
-   68 |     TMRA_PWM_Start(CM_TMRA_4, TMRA_CH3);
-      |     ^~~~~~~~~~~~~~
-      |     TMRA_Start
-
-[2026-11-25 16:24:30]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': object (.o) file not exist
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 16:24:33]	[done]
+[2026-12-01 16:40:05]	[done]
 	build successfully !
 
-[2026-11-25 17:05:59]	[info] incremental build: 2 source files changed
+[2026-12-01 16:41:11]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 17:06:01]	[done]
+[2026-12-01 16:41:13]	[done]
 	build successfully !
 
-[2026-11-25 17:09:30]	[info] incremental build: 1 source files changed
+[2026-12-01 16:42:47]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 17:09:31]	compilation failed at : "c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c", exit code: 1
-command: 
-  "C:\Users\rsta1033\.eide\tools\gcc_arm\bin\arm-none-eabi-gcc.exe" -c -xc -std=gnu99 -I. -ICMSIS/Core/Include -Icommon -Idriver/inc -Isource -IPSFB -D"__DEBUG" -D"HC32F334" -D"USE_DDL_DRIVER" -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -O0 -Wall -g -ffunction-sections -fdata-sections -fsigned-char --specs=nano.specs --specs=nosys.specs -fmessage-length=0 -mthumb-interwork -Wall -o ./build/Debug/.obj/source/main.o -MMD ./source/main.c
-   at unify_builder.Program.Main(String[] args_)
----
-./source/main.c: In function 'main':
-./source/main.c:55:5: error: implicit declaration of function 'PWM_BSP_Init'; did you mean 'PSFB_BSP_Init'? [-Wimplicit-function-declaration]
-   55 |     PWM_BSP_Init();                 // 初始化PWM
-      |     ^~~~~~~~~~~~
-      |     PSFB_BSP_Init
-
-[2026-11-25 17:09:45]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 17:09:47]	[done]
+[2026-12-01 16:42:50]	[done]
 	build successfully !
 
-[2026-11-25 17:16:52]	[info] incremental build: 2 source files changed
+[2026-12-01 16:46:19]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 17:16:54]	[done]
+[2026-12-01 16:46:21]	[done]
 	build successfully !
 
-[2026-11-25 17:17:35]	[info] incremental build: 2 source files changed
+[2026-12-01 16:47:31]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 17:17:37]	[done]
+[2026-12-01 16:47:33]	[done]
 	build successfully !
 
-[2026-11-25 17:18:05]	[info] incremental build: 2 source files changed
+[2026-12-01 16:49:29]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 17:18:07]	[done]
+[2026-12-01 16:49:32]	[done]
 	build successfully !
 
-[2026-11-25 17:18:36]	[info] incremental build: 2 source files changed
+[2026-12-01 16:49:49]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 17:18:38]	[done]
+[2026-12-01 16:49:51]	[done]
 	build successfully !
 
-[2026-11-25 17:20:47]	[info] incremental build: 2 source files changed
+[2026-12-01 16:54:02]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 17:20:49]	[done]
+[2026-12-01 16:54:04]	[done]
 	build successfully !
 
-[2026-11-25 17:21:41]	[info] incremental build: 2 source files changed
+[2026-12-01 17:04:47]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 17:21:43]	[done]
+[2026-12-01 17:04:49]	[done]
 	build successfully !
 
-[2026-11-25 17:23:37]	[info] incremental build: 2 source files changed
+[2026-12-01 17:06:03]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 17:23:39]	[done]
+[2026-12-01 17:06:05]	[done]
 	build successfully !
 
-[2026-11-25 17:24:06]	[info] incremental build: 2 source files changed
+[2026-12-01 17:10:28]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 17:24:08]	[done]
+[2026-12-01 17:10:32]	[done]
 	build successfully !
 
-[2026-11-25 17:24:28]	[info] incremental build: 2 source files changed
+[2026-12-01 17:17:14]	[info] incremental build: 1 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 17:24:30]	[done]
+[2026-12-01 17:17:18]	[done]
 	build successfully !
 
-[2026-11-25 17:24:52]	[info] incremental build: 2 source files changed
+[2026-12-01 17:23:17]	[info] incremental build: 2 source files changed
 These source files will be recompiled
 ---
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\PSFB\adc.c': source file has been changed.
+'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64\source\main.c': source file is always in build.
 
-[2026-11-25 17:24:54]	[done]
-	build successfully !
-
-[2026-11-25 17:25:02]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 17:25:05]	[done]
-	build successfully !
-
-[2026-11-25 17:25:25]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 17:25:27]	[done]
-	build successfully !
-
-[2026-11-25 17:27:36]	[info] incremental build: 2 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\PSFB\pwm.c': source file has been changed.
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 17:27:39]	[done]
-	build successfully !
-
-[2026-11-25 17:27:48]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 17:27:50]	[done]
-	build successfully !
-
-[2026-11-25 17:29:49]	[info] incremental build: 1 source files changed
-These source files will be recompiled
----
-'c:\Users\rsta1033\Desktop\Starter\HC32F334\F334_LQ64_DAB\XHCODE\Eclipse\source\main.c': source file is always in build.
-
-[2026-11-25 17:29:51]	[done]
+[2026-12-01 17:23:19]	[done]
 	build successfully !
 

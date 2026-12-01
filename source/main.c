@@ -84,16 +84,19 @@ int main(void)
                 snprintf(UartStr, sizeof(UartStr), "PSFB Start\n");
                 Log_SendString(UartStr);
                 PSFB_Start();
+                // PSFB_Soft_Start(PSFB_SS_ENABLE);
             }
         }
 
         /** 时间更新 */
-        if (m_stcTime.cnt2 >= 5000U)
+        if (m_stcTime.cnt2 >= 10U)
         {
             m_stcTime.cnt2 = 0U;
-            float current = ISENSE_Sample();
-            snprintf(UartStr, sizeof(UartStr), "Current: %0.2f A\n", current);
-            Log_SendString(UartStr);
+            PWM_SetDutyCycle(PWM_GetDutyCycle() + 1U);       // 每10ms增加占空比
+            if (PWM_GetDutyCycle() >= PWM_Period)
+            {
+                PWM_SetDutyCycle(0U);
+            }
 
         }
 
@@ -103,6 +106,10 @@ int main(void)
             u8LastSec = (uint8_t)m_stcTime.SS;
             snprintf(UartStr, sizeof(UartStr), "LED blink\nTime: %02d:%02d:%02d\n", m_stcTime.HH, m_stcTime.MM, m_stcTime.SS);
             Log_SendString(UartStr);
+
+            snprintf(UartStr, sizeof(UartStr), "ADC Avg Value: %d\n", ISENSE_ReadAvg());
+            Log_SendString(UartStr);
+            
         }
 
     }

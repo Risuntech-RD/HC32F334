@@ -38,7 +38,6 @@ extern "C" {
 #define ISENSE_ADC_MAXCODE      (4095U)
 #define ISENSE_OVERCURRENT_A    (3.0f)
 #define ISENSE_DMA_BUF_DEPTH    (16U)
-#define ISENSE_FILTER_WINDOW    (8U)
 
 #define ISENSE_ADC_TO_CURRENT(adc)\
         ((float)(adc) * ISENSE_ADC_VREF_V / ISENSE_ADC_MAXCODE / (ISENSE_AMP_GAIN * ISENSE_SHUNT_OHM))
@@ -55,9 +54,8 @@ extern volatile uint16_t        isenseDmaBuf[ISENSE_DMA_BUF_DEPTH];
 
 
 /*===================== 函数声明 =====================*/
-float               ISENSE_Sample(void);
-float               ISENSE_GetCurrent(void);
 uint8_t             ISENSE_CheckOverCurrent(void);
+uint16_t            ISENSE_ReadAvg(void);
 void                ISENSE_BSP_Init(void);
 
 
@@ -66,4 +64,3 @@ void                ISENSE_BSP_Init(void);
 #endif
 
 #endif /* __ADC_H__ */
-

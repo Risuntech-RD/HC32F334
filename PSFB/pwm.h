@@ -23,15 +23,22 @@
 extern "C" {
 #endif
 
-#define     PWM_TIM_PORT         (GPIO_PORT_A)
-#define     PWM_TIM_PIN          (GPIO_PIN_03)
-#define     PWM_TIM_FUNC         (GPIO_FUNC_13)   /* PA3 -> TMRA_4_PWM3 */
-#define     PWM_TIM_UNIT         (CM_TMRA_4)
+#define     PWM_TIM_PORT        (GPIO_PORT_A)
+#define     PWM_TIM_PIN         (GPIO_PIN_03)
+#define     PWM_TIM_FUNC        (GPIO_FUNC_13)      /* PA3 -> TMRA_4_PWM3 */
+#define     PWM_TIM_UNIT        (CM_TMRA_4)
 
+#define     PWM_Period          (479U)              /* 120MHz / 1 / 500 = 250kHz */
+#define     PWM_DutyCycle       (PWM_Period / 2)
 
 /*===================== 函数声明 =====================*/
-
 void                PWM_BSP_Init(void);
+
+void                PWM_SetDutyCycle(uint32_t u32DutyCycle);
+uint32_t            PWM_GetDutyCycle(void);
+void                PWM_SetPeriod(uint32_t u32Period);
+uint32_t            PWM_GetPeriod(void);
+
 
 
 #ifdef __cplusplus
