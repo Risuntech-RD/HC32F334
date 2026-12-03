@@ -54,8 +54,8 @@ static void ISENSE_ADC_Init(void)
 
     /* ADC1 序列A 触发源选择 EVT0 */
     ADC_TriggerConfig(ISENSE_ADC_UNIT, ADC_SEQ_A, ADC_HARDTRIG_EVT0);
-    /* AOS 将 HRPWM1 下溢(CTR=valley)事件映射到 ADC1 EVT0 触发输入 */
-    AOS_SetTriggerEventSrc(AOS_ADC1_0, EVT_SRC_HRPWM_1_OVF);
+    /* AOS 将 HRPWM2 下溢(CTR=valley)事件映射到 ADC1 EVT0 触发输入 */
+    AOS_SetTriggerEventSrc(AOS_ADC1_0, EVT_SRC_HRPWM_2_UDF);
     ADC_TriggerCmd(ISENSE_ADC_UNIT, ADC_SEQ_A, ENABLE);
 
     ADC_Start(ISENSE_ADC_UNIT);

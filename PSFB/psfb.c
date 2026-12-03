@@ -219,7 +219,7 @@ void PWM_Config(uint32_t u32PeriodValue, uint32_t u32CompareValue, uint32_t u32D
 {
     stc_hrpwm_init_t            stcHrpwmInit;
     stc_hrpwm_pwm_init_t        stcPwmInit;
-    stc_hrpwm_deadtime_config_t stcDeadTimeConfig;
+    // stc_hrpwm_deadtime_config_t stcDeadTimeConfig;
 
     /* HRPWM1 为移相(PH)模块硬件固定主时基: 必须先设置其周期, PHSCMP 匹配才会产生相位事件 */
     (void)HRPWM_StructInit(&stcHrpwmInit);
@@ -254,21 +254,18 @@ void PWM_Config(uint32_t u32PeriodValue, uint32_t u32CompareValue, uint32_t u32D
     (void)HRPWM_PWM_ChAInit(HRPWM_MASTER, &stcPwmInit);
     (void)HRPWM_PWM_ChAInit(HRPWM_SLAVE, &stcPwmInit);
 
-    stcPwmInit.u32StartPolarity             = HRPWM_PWM_START_HIGH;
-    stcPwmInit.u32UpMatchAPolarity          = HRPWM_PWM_UP_MATCH_A_LOW;
-    stcPwmInit.u32DownMatchAPolarity        = HRPWM_PWM_DOWN_MATCH_A_HIGH;
     (void)HRPWM_PWM_ChBInit(HRPWM_MASTER, &stcPwmInit);
     (void)HRPWM_PWM_ChBInit(HRPWM_SLAVE, &stcPwmInit);
 
     /* 死区: 左右桥对称死区, 防止上下管直通 */
-    (void)HRPWM_DeadTimeStructInit(&stcDeadTimeConfig);
-    stcDeadTimeConfig.u32EqualUpDown = HRPWM_DEADTIME_EQUAL_ON;
-    (void)HRPWM_DeadTimeConfig(HRPWM_MASTER, &stcDeadTimeConfig);
-    (void)HRPWM_DeadTimeConfig(HRPWM_SLAVE,  &stcDeadTimeConfig);
-    HRPWM_SetDeadTimeUpValue(HRPWM_MASTER, u32DeadTimeValue);
-    HRPWM_SetDeadTimeUpValue(HRPWM_SLAVE,  u32DeadTimeValue);
-    HRPWM_DeadTimeEnable(HRPWM_MASTER);
-    HRPWM_DeadTimeEnable(HRPWM_SLAVE);
+    // (void)HRPWM_DeadTimeStructInit(&stcDeadTimeConfig);
+    // stcDeadTimeConfig.u32EqualUpDown = HRPWM_DEADTIME_EQUAL_ON;
+    // (void)HRPWM_DeadTimeConfig(HRPWM_MASTER, &stcDeadTimeConfig);
+    // (void)HRPWM_DeadTimeConfig(HRPWM_SLAVE,  &stcDeadTimeConfig);
+    // HRPWM_SetDeadTimeUpValue(HRPWM_MASTER, u32DeadTimeValue);
+    // HRPWM_SetDeadTimeUpValue(HRPWM_SLAVE,  u32DeadTimeValue);
+    // HRPWM_DeadTimeEnable(HRPWM_MASTER);
+    // HRPWM_DeadTimeEnable(HRPWM_SLAVE);
 
     /* IDLE 空闲电平配置为低: 停止/异常进入 IDLE 时, 输出安全钳位到低, 避免毛刺 */
     HRPWM_IDLE_SetChAIdleLevel(HRPWM_MASTER, HRPWM_IDLE_CHA_LVL_LOW);
